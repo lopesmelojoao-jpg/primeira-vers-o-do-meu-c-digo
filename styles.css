@@ -1,0 +1,64 @@
+
+body {
+  color: rgb(5, 5, 5);
+  background: rgb(252, 7, 219);
+    font-family: "Libertinus Serif Display", system-ui;
+}
+
+header {
+  border-bottom: solid 2px rgb(3, 152, 252);
+  padding: 20px;
+  font-size: 32px;
+  color: rgb(3, 142, 255)
+}  
+.chamada{
+    background: rgb(2, 152, 238);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+  margin-right: 5%;
+}
+h2{
+  font-size: 80px;
+}
+
+p{
+  font-size: 25px;
+}
+
+img{
+  height: 200px;
+}
+
+.outrasobras{
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+}
+
+.musicas{
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+.outrasobras img{
+  opacity: 0.5;
+}
+
+.outrasobras img:hover{
+  opacity: 1.0;
+  border: 3px solid rgb(16, 51, 252);
+}
+
+.musicas h3{
+  color: rgb(2, 90, 190);
+}
+
+h3{
+  font-size: 40px;
+  
+}
